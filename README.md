@@ -4,6 +4,10 @@ What runs where. One file for each app and environment, complete and readable. [
 
 For everybody who wants to know what runs, since when, and who agreed to it. Nobody needs a right for that.
 
+![An engineer asks Pave for production, and Pave opens a pull request that changes one file here. An approver says yes in pave-approval, and only then Pave merges. Flux fetches the files, and the cell maker writes them into OpenRiti, which runs the app.](docs/drawings/way-of-a-change.png)
+
+*Its source is [way-of-a-change.drawio](docs/drawings/way-of-a-change.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
+
 ## Read it in five minutes
 
 `apps/<app>/<environment>.yaml` holds every value with which an app runs in `development`, `staging` or `production`. No file means that the app is not there. Previews of a pull request have none.

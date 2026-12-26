@@ -4,6 +4,8 @@
 
 Three meet in this repository: Pave writes, people read and say yes, and the clusters follow. A merge here is the first lock in front of production, and `platform-clusters/last-check` is the second.
 
+![An engineer asks Pave for production, and Pave opens a pull request that changes one file here. An approver says yes in pave-approval, and only then Pave merges. Flux fetches the files, and the cell maker writes them into OpenRiti, which runs the app.](../../../docs/drawings/way-of-a-change.png)
+
 The file for refunds in production exists as an example, 35 lines. The program that makes it was tried on the example apps: the same input gives the same letters. On 25 December a file in this form became running programs in a real cluster within seven seconds. On GitHub we tried the check `approval` with a workflow in the place of the App. Pave itself does not exist yet.
 
 ## Goals / Non-Goals

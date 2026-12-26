@@ -23,6 +23,7 @@
   - Open: not tried here yet.
 - [ ] 2.5 A pull request that takes a file out. The test tries it with and without `pave app retire`, and sees that only the first is merged
   - Open: a request that takes files out without `pave app retire` waits for a yes, as it should. Nobody has retired an app with the command here yet.
+- [x] 2.6 Draw the way of a change, and show it at the top of the README. The check of `platform-workflows` compares it with the files under `apps/`. Seen on 26 December, by hand: it found nothing wrong, and with a file for a fourth environment it named that one.
 
 ## 3. The request
 
