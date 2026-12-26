@@ -3,8 +3,8 @@ kind: Cell
 app: ledger
 environment: staging
 version: v1.0.1
-image: sha256:779a3ea7edec79e8a27a01c7416afca6304f790c5b21cff7808c6a9242f37b62
-record: R-1318
+image: sha256:fb213f0d3e5eca84ab68c241cbf9ef221e1ac7fafa3b571dbab7086aa52ea930
+record: R-1333
 owner: settlement
 tier: critical
 data: confidential
