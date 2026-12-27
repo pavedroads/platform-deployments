@@ -4,7 +4,7 @@ What runs where. One file for each app and environment, complete and readable. [
 
 For everybody who wants to know what runs, since when, and who agreed to it. Nobody needs a right for that.
 
-![An engineer asks Pave for production, and Pave opens a pull request that changes one file here. An approver says yes in pave-approval, and only then Pave merges. Flux fetches the files, and the cell maker writes them into OpenRiti, which runs the app.](docs/drawings/way-of-a-change.png)
+![An engineer asks Pave for production, and Pave opens a pull request that changes one file here. An approver says yes on the approval page, and only then Pave merges. Flux fetches the files, and the cell maker writes them into OpenRiti, which runs the app.](docs/drawings/way-of-a-change.png)
 
 *Its source is [way-of-a-change.drawio](docs/drawings/way-of-a-change.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
 
@@ -49,7 +49,7 @@ A secret stands here by its name only. Its value never comes near Git.
 ## How a file gets here, and into the clusters
 
 1. Pave opens a pull request that changes one file. The description says what was checked, who asked and who read the change.
-2. The check `approval` comes from a program of its own, [`pave-approval`](https://github.com/pavedroads/security-guardrails). Development and staging pass by themselves. Production waits for a person.
+2. The check `approval` comes from a program of its own, [the approval service](https://github.com/pavedroads/security-guardrails). Development and staging pass by themselves. Production waits for a person.
 3. Pave merges. The clusters fetch `main` every 30 seconds, and Pave's [cell maker](https://github.com/pavedroads/platform-cli/tree/main/cells) turns the file into what OpenRiti runs.
 
 Nothing here has a version or a package: `main` is what counts. Nothing here runs with a right to write.

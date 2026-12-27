@@ -22,7 +22,7 @@ An app that runs in an environment SHALL have the file `apps/<app>/<environment>
 
 ### Requirement: Only Pave writes here
 
-Everybody of ours SHALL be able to read every file. Only the App `pave` can change one, and only by a pull request. No person, team or workflow has a right to write. While Pave is down, the two owners of the organisation (`company-org/strong-accounts`) can bring one in together, with `record: none`, and the check and the permit of the approval machine. A change on main that did not come from Pave SHALL be told to Security within a minute: an owner or a thief was here.
+Everybody of ours SHALL be able to read every file. Only the App `platform` can change one, and only by a pull request. No person, team or workflow has a right to write. While Pave is down, the two owners of the organisation (`company-org/strong-accounts`) can bring one in together, with `record: none`, and the check and the permit of the approval machine. A change on main that did not come from Pave SHALL be told to Security within a minute: an owner or a thief was here.
 
 #### Scenario: Tom wants to help
 

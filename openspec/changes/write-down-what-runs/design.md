@@ -4,7 +4,7 @@
 
 Three meet in this repository: Pave writes, people read and say yes, and the clusters follow. A merge here is the first lock in front of production, and `platform-clusters/last-check` is the second.
 
-![An engineer asks Pave for production, and Pave opens a pull request that changes one file here. An approver says yes in pave-approval, and only then Pave merges. Flux fetches the files, and the cell maker writes them into OpenRiti, which runs the app.](../../../docs/drawings/way-of-a-change.png)
+![An engineer asks Pave for production, and Pave opens a pull request that changes one file here. An approver says yes on the approval page, and only then Pave merges. Flux fetches the files, and the cell maker writes them into OpenRiti, which runs the app.](../../../docs/drawings/way-of-a-change.png)
 
 The file for refunds in production exists as an example, 35 lines. The program that makes it was tried on the example apps: the same input gives the same letters. On 25 December a file in this form became running programs in a real cluster within seven seconds. On GitHub we tried the check `approval` with a workflow in the place of the App. Pave itself does not exist yet.
 
@@ -23,7 +23,7 @@ The file for refunds in production exists as an example, 35 lines. The program t
 
 **Development and staging go the same way.** One way to write means one rule for main without an exception. It costs about a minute for each merge. Looked at: letting Pave write there directly. Then the rule needs a name that may go around it, and GitHub allows that for a whole branch, never for one folder. So the same name would open production.
 
-**The yes counts for one difference.** A request that waited while the file changed is made again. `pave-approval` takes its check back by itself, so a broken Pave can't merge the old one. Looked at: letting GitHub merge what does not touch the same lines. It would bring back a version that somebody took out at night.
+**The yes counts for one difference.** A request that waited while the file changed is made again. The approval service takes its check back by itself, so a broken Pave can't merge the old one. Looked at: letting GitHub merge what does not touch the same lines. It would bring back a version that somebody took out at night.
 
 **GitHub's view of deployments is a window, not a lock.** Pave writes there how far a release is. GitHub's environments with their own approval are not used: they ask a fixed list of people, and know neither who wrote a change nor who is away.
 
@@ -31,7 +31,7 @@ The file for refunds in production exists as an example, 35 lines. The program t
 
 ## Risks / Trade-offs
 
-- [Somebody who controls Pave writes other settings, doors or copies] → They need the yes of an approver, and the page of `pave-approval` shows the difference from GitHub, not from Pave. Only the program itself has a second lock.
+- [Somebody who controls Pave writes other settings, doors or copies] → They need the yes of an approver, and the page of the approval service shows the difference from GitHub, not from Pave. Only the program itself has a second lock.
 - [Everybody can read here which version runs, with which partner] → This is a demo with invented apps. At work the repository is private.
 - [An owner of the organisation can switch the rule off] → The hourly check puts it back and tells Security (`company-org/github-settings`), and a change that is not Pave's is told within a minute. The check on the approval machine tells it, so also while Pave is down. Production still asks for the permit.
 - [GitHub is down] → Nothing new goes out. What runs goes on, and one person can go back by hand.
@@ -42,5 +42,5 @@ The file for refunds in production exists as an example, 35 lines. The program t
 
 - One App opens the pull request, and another one sets the check that lets it in.
 - `approval` that passes by itself for development and staging, once `repository.yml` is green, and how long that takes.
-- The App `pave` writing in GitHub's view of deployments. It has the right (`company-org/settings/apps.yaml`).
+- The App `platform` writing in GitHub's view of deployments. It has the right (`company-org/settings/apps.yaml`).
 - Two requests for the same app in the same second.
