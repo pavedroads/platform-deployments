@@ -31,7 +31,7 @@ The file for refunds in production exists as an example, 35 lines. The program t
 
 ## Risks / Trade-offs
 
-- [Somebody who controls Pave writes other settings, doors or copies] → They need the yes of an approver, and the page of the approval service shows the difference from GitHub, not from Pave. Only the program itself has a second lock.
+- [Somebody who controls Pave writes other settings, doors or copies] → They need the yes of an approver, and the approval page shows the difference from GitHub, not from Pave. Only the program itself has a second lock.
 - [Everybody can read here which version runs, with which partner] → This is a demo with invented apps. At work the repository is private.
 - [An owner of the organisation can switch the rule off] → The hourly check puts it back and tells Security (`company-org/github-settings`), and a change that is not Pave's is told within a minute. The check on the approval machine tells it, so also while Pave is down. Production still asks for the permit.
 - [GitHub is down] → Nothing new goes out. What runs goes on, and one person can go back by hand.

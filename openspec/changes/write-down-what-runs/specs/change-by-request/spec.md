@@ -8,7 +8,7 @@ How something changes in production: one pull request, opened and merged by Pave
 
 ### Requirement: One request shows all that will change
 
-Every change to production SHALL be one pull request that Pave opens for whoever asked, and it changes one file. The difference in it SHALL be all that changes. Above it Pave SHALL write what it checked (`platform-cli/releases`): healthy in staging, who read each change, what the scanner says, how much may still fail, and whether the apps it calls let it in. A change of two apps is two requests, the called app first.
+Every change to production SHALL be one pull request that Pave opens for whoever asked, and it changes one file. The difference in it SHALL be all that changes. Above it Pave SHALL write what it checked (`platform-cli/releases`): healthy in staging, who read each change, what our scanner says, how much may still fail, and whether the apps it calls let it in. A change of two apps is two requests, the called app first.
 
 #### Scenario: Leila asks for v1.1.0
 
@@ -22,7 +22,7 @@ GitHub SHALL merge a pull request here only with the check `approval`, set by th
 
 #### Scenario: Sofia says yes
 
-- **WHEN** Sofia gives the second factor on the page of the approval service
+- **WHEN** Sofia gives the second factor on the approval page
 - **THEN** Pave merges, and leaves in Git: "Asked by Leila Haddad. Read and approved by Sofia Marques. Image sha256:9f2c61d4…e07b. Run record R-1077."
 
 #### Scenario: Somebody holds Pave
