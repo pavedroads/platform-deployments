@@ -2,9 +2,9 @@ apiVersion: pavedroads.dev/v1
 kind: Cell
 app: ledger
 environment: development
-version: v1.0.2
-image: sha256:5cfe0c0089c933e7d515051879e8856f44f77c3040382210dd928f69d6cf873b
-record: R-1369
+version: v1.1.0
+image: sha256:b6be23b183f87dd89e07930003f7460b49ed305615fddddaa7bd1c560fc60118
+record: R-1371
 owner: settlement
 tier: critical
 data: confidential
