@@ -6,7 +6,7 @@ Three meet in this repository: Pave writes, people read and say yes, and the clu
 
 ![An engineer asks Pave for production, and Pave opens a pull request that changes one file here. An approver says yes on the approval page, and only then Pave merges. Flux fetches the files, and the cell maker writes them into OpenRiti, which runs the app.](../../../docs/drawings/way-of-a-change.png)
 
-The file for refunds in production exists as an example, 35 lines. The program that makes it was tried on the example apps: the same input gives the same letters. On 25 December a file in this form became running programs in a real cluster within seven seconds. On GitHub we tried the check `approval` with a workflow in the place of the App. Pave itself does not exist yet.
+The file for refunds in production exists as an example, 35 lines. The program that makes it was tried on the example apps: the same input gives the same letters. On 25 December a file in this form became running programs in a real cluster within seven seconds. On GitHub we tried the check `approval` with a workflow in the place of the App. All of that was before Pave was there.
 
 ## Goals / Non-Goals
 
@@ -40,7 +40,4 @@ The file for refunds in production exists as an example, 35 lines. The program t
 
 ## Not tried yet
 
-- One App opens the pull request, and another one sets the check that lets it in.
-- `approval` that passes by itself for development and staging, once `repository.yml` is green, and how long that takes.
-- The App `platform` writing in GitHub's view of deployments. It has the right (`company-org/settings/apps.yaml`).
 - Two requests for the same app in the same second.
