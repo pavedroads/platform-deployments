@@ -40,7 +40,4 @@ The file for refunds in production exists as an example, 35 lines. The program t
 
 ## Not tried yet
 
-- One App opens the pull request, and another one sets the check that lets it in.
-- `approval` that passes by itself for development and staging, once `repository.yml` is green, and how long that takes.
-- The App `platform` writing in GitHub's view of deployments. It has the right (`company-org/settings/apps.yaml`).
 - Two requests for the same app in the same second.
