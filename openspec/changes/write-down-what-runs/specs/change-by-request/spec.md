@@ -8,7 +8,7 @@ How something changes in production: one pull request, opened and merged by Pave
 
 ### Requirement: One request shows all that will change
 
-Every change to production SHALL be one pull request that Pave opens for whoever asked, and it changes one file. The difference in it SHALL be all that changes. Above it Pave SHALL write what it checked (`platform-pave/releases`): healthy in staging, who read each change, what Porthos says, how much may still fail, and whether the apps it calls let it in. A change of two apps is two requests, the called app first.
+Every change to production SHALL be one pull request that Pave opens for whoever asked, and it changes one file. The difference in it SHALL be all that changes. Above it Pave SHALL write what it checked (`platform-cli/releases`): healthy in staging, who read each change, what our scanner says, how much may still fail, and whether the apps it calls let it in. A change of two apps is two requests, the called app first.
 
 #### Scenario: Leila asks for v1.1.0
 
@@ -18,11 +18,11 @@ Every change to production SHALL be one pull request that Pave opens for whoever
 
 ### Requirement: No merge without the check, for anybody
 
-GitHub SHALL merge a pull request here only with the check `approval`, set by the App `pave-approval` on exactly this commit. Pave can't set it, and nobody may go around it. Who has to say yes: `security-guardrails/approval`.
+GitHub SHALL merge a pull request here only with the check `approval`, set by the App `approval` on exactly this commit. Pave can't set it, and nobody may go around it. Who has to say yes: `security-guardrails/approval`.
 
 #### Scenario: Sofia says yes
 
-- **WHEN** Sofia gives the second factor on the page of `pave-approval`
+- **WHEN** Sofia gives the second factor on the approval page
 - **THEN** Pave merges, and leaves in Git: "Asked by Leila Haddad. Read and approved by Sofia Marques. Image sha256:9f2c61d4…e07b. Run record R-1077."
 
 #### Scenario: Somebody holds Pave
@@ -32,7 +32,7 @@ GitHub SHALL merge a pull request here only with the check `approval`, set by th
 
 ### Requirement: An old request never wins
 
-A yes SHALL count for the file as it was when the request was made. When it changes, `pave-approval` SHALL take its check back within a minute, and Pave SHALL close the request and make a new one, which needs its own yes. One app has one open request for production at a time.
+A yes SHALL count for the file as it was when the request was made. When it changes, the approval service SHALL take its check back within a minute, and Pave SHALL close the request and make a new one, which needs its own yes. One app has one open request for production at a time.
 
 #### Scenario: A night in between
 
@@ -41,7 +41,7 @@ A yes SHALL count for the file as it was when the request was made. When it chan
 
 ### Requirement: Going back waits for nobody
 
-Bringing back one of the last two healthy versions, or stopping something, SHALL pass at once: without a second person, and by itself when a release does worse (`platform-pave/releases`).
+Bringing back one of the last two healthy versions, or stopping something, SHALL pass at once: without a second person, and by itself when a release does worse (`platform-cli/releases`).
 
 #### Scenario: 03:12
 
@@ -50,7 +50,7 @@ Bringing back one of the last two healthy versions, or stopping something, SHALL
 
 ### Requirement: Development and staging ask no person
 
-A change to development or staging SHALL be a pull request too. `approval` SHALL pass it by itself only when Pave opened it from a branch here, it changes one such file, and the image was built from `main` of the app's own repository. One that touches production, or takes a file out, never passes by itself, except going back, stopping, starting again, and a practice app (`platform-golden-paths/paths`).
+A change to development or staging SHALL be a pull request too. `approval` SHALL pass it by itself only when Pave opened it from a branch here, it changes one such file, and the image was built from `main` of the app's own repository. One that touches production, or takes a file out, never passes by itself, except going back, stopping, starting again, and a practice app (`platform-archetypes/paths`).
 
 #### Scenario: A stranger sends one
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-One place that says what runs where: which files are here, who can write them, and what their history tells. What stands inside a file is the contract `specs/cell-file`.
+One place that says what runs where: which files are here, who can write them, and what their history tells. What stands inside a file is the contract `company-specs/cell-file`.
 
 ## ADDED Requirements
 
@@ -22,7 +22,7 @@ An app that runs in an environment SHALL have the file `apps/<app>/<environment>
 
 ### Requirement: Only Pave writes here
 
-Everybody of ours SHALL be able to read every file. Only the App `pave` can change one, and only by a pull request. No person, team or workflow has a right to write. While Pave is down, the two owners of the organisation (`org/strong-accounts`) can bring one in together, with `record: none`, and the check and the permit of the approval machine. A change on main that did not come from Pave SHALL be told to Security within a minute: an owner or a thief was here.
+Everybody of ours SHALL be able to read every file. Only the App `platform` can change one, and only by a pull request. No person, team or workflow has a right to write. While Pave is down, the two owners of the organisation (`company-org/strong-accounts`) can bring one in together, with `record: none`, and the check and the permit of the approval machine. A change on main that did not come from Pave SHALL be told to Security within a minute: an owner or a thief was here.
 
 #### Scenario: Tom wants to help
 
@@ -56,9 +56,23 @@ A file SHALL be taken out only by the change that belongs to `pave app retire`, 
 
 ### Requirement: Nothing here helps a thief
 
-Beside the cell files the repository SHALL hold only a README, the licence, these specs, and two files that every repository has: the check (`platform-workflows/app-build`) and the settings for updates (`org/dependency-updates`). Nothing here runs with a right to write. A secret stands here by its name, never by its value. No file holds a customer's data.
+Beside the cell files the repository SHALL hold only a README with its drawing, the licence, these specs, and two files that every repository has: the check (`platform-workflows/app-build`) and the settings for updates (`company-org/dependency-updates`). Nothing here runs with a right to write. A secret stands here by its name, never by its value. No file holds a customer's data.
 
 #### Scenario: Somebody copies everything
 
 - **WHEN** a stranger reads every file and the whole history
 - **THEN** they find the name `CARD_PROCESSOR_KEY`, and its value nowhere
+
+### Requirement: The README opens with the way of a change
+
+The README SHALL open with one drawing that shows who writes a file here, who agrees, and who reads it. It SHALL name every environment that a file can stand for, and no app. Its source SHALL lie beside the picture.
+
+#### Scenario: A fourth environment
+
+- **WHEN** an app gets a file for an environment that the drawing does not name
+- **THEN** the check is red, and names it
+
+#### Scenario: Tom looks before asking
+
+- **WHEN** Tom opens the README to change the copies of payouts
+- **THEN** the first picture shows that only Pave writes here, and that the line comes from the app

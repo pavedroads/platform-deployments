@@ -1,8 +1,12 @@
 # platform-deployments
 
-What runs where. One file for each app and environment, complete and readable. [Pave](https://github.com/pavedroads/platform-pave) writes them, a pull request for each change, and the history is the log. What it promises, and how far it is: [the spec](openspec/changes/write-down-what-runs/proposal.md), and [what is done and what is not](openspec/changes/write-down-what-runs/tasks.md).
+What runs where. One file for each app and environment, complete and readable. [Pave](https://github.com/pavedroads/platform-cli) writes them, a pull request for each change, and the history is the log. What it promises, and how far it is: [the spec](openspec/changes/write-down-what-runs/proposal.md), and [what is done and what is not](openspec/changes/write-down-what-runs/tasks.md).
 
 For everybody who wants to know what runs, since when, and who agreed to it. Nobody needs a right for that.
+
+![An engineer asks Pave for production, and Pave opens a pull request that changes one file here. An approver says yes on the approval page, and only then Pave merges. Flux fetches the files, and the cell maker writes them into OpenRiti, which runs the app.](docs/drawings/way-of-a-change.png)
+
+*Its source is [way-of-a-change.drawio](docs/drawings/way-of-a-change.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
 
 ## Read it in five minutes
 
@@ -34,7 +38,7 @@ Nobody writes here by hand, and GitHub refuses it. Every line comes from somewhe
 |---|---|
 | `version`, `image` | a merge into `main` of the app's own repository. Production: `pave release promote <app>`, and an approver says yes |
 | `settings`, `copies`, `size`, `openTo`, `calls`, `uses`, `secrets`, `objectives` | `app.yaml` in the app's own repository. They arrive with its next version |
-| the number behind a type, such as `api 3.1.0` | the version of the shared build that the app's `ci.yml` names (`versions.yaml` in [platform-golden-paths](https://github.com/pavedroads/platform-golden-paths)) |
+| the number behind a type, such as `api 3.1.0` | the version of the shared build that the app's `ci.yml` names (`versions.yaml` in [platform-archetypes](https://github.com/pavedroads/platform-archetypes)) |
 | `paused` | `pave app pause` and `pave app resume`. While the line stands here, nothing starts that part |
 | `record` | Pave counts it |
 
@@ -45,8 +49,8 @@ A secret stands here by its name only. Its value never comes near Git.
 ## How a file gets here, and into the clusters
 
 1. Pave opens a pull request that changes one file. The description says what was checked, who asked and who read the change.
-2. The check `approval` comes from a program of its own, [`pave-approval`](https://github.com/pavedroads/security-guardrails). Development and staging pass by themselves. Production waits for a person.
-3. Pave merges. The clusters fetch `main` every 30 seconds, and the cell maker of [platform-pave](https://github.com/pavedroads/platform-pave/tree/main/cells) turns the file into what OpenRiti runs.
+2. The check `approval` comes from a program of its own, [the approval service](https://github.com/pavedroads/security-guardrails). Development and staging pass by themselves. Production waits for a person.
+3. Pave merges. The clusters fetch `main` every 30 seconds, and Pave's [cell maker](https://github.com/pavedroads/platform-cli/tree/main/cells) turns the file into what OpenRiti runs.
 
 Nothing here has a version or a package: `main` is what counts. Nothing here runs with a right to write.
 
@@ -60,4 +64,4 @@ The two before it, `practice-app` and `practice-caller`, ended on 25 December 20
 
 ## Where the rest is written
 
-[What this repository promises](openspec/changes/write-down-what-runs/proposal.md), [how](openspec/changes/write-down-what-runs/design.md), [what is done and what is not](openspec/changes/write-down-what-runs/tasks.md). The form of a file is the contract [`cell-file`](https://github.com/pavedroads/specs/tree/main/contracts/cell-file). Licence: [MIT](LICENSE).
+[What this repository promises](openspec/changes/write-down-what-runs/proposal.md), [how](openspec/changes/write-down-what-runs/design.md), [what is done and what is not](openspec/changes/write-down-what-runs/tasks.md). The form of a file is the contract [`cell-file`](https://github.com/pavedroads/company-specs/tree/main/contracts/cell-file). Licence: [MIT](LICENSE).
