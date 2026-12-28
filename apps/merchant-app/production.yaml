@@ -2,9 +2,9 @@ apiVersion: pavedroads.dev/v1
 kind: Cell
 app: merchant-app
 environment: production
-version: v1.0.1
-image: sha256:bc62a05f44fc3f020d6d483cce942c9bfbde6de2fa4e44fc6db2a95095416629
-record: R-1139
+version: v1.0.2
+image: sha256:ae3982e14e4bc71c337a435c7c4c91ea01a75d558da4adbcce0739c2dcbdcbcf
+record: R-1375
 owner: merchants
 tier: critical
 data: confidential
