@@ -2,9 +2,9 @@ apiVersion: pavedroads.dev/v1
 kind: Cell
 app: payouts
 environment: staging
-version: v1.1.1
-image: sha256:f923293db4c510488d7e0268575bc8a0fdd72357f14bff3a0c021c48ea13c06e
-record: R-1378
+version: v1.2.0
+image: sha256:e2828c653d5cb551d99f7414df65666ac17a313fb14e020cb39538ff37ae92c4
+record: R-1382
 owner: settlement
 tier: critical
 data: confidential
