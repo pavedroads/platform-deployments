@@ -54,13 +54,13 @@ A secret stands here by its name only. Its value never comes near Git.
 
 Nothing here has a version or a package: `main` is what counts. Nothing here runs with a right to write.
 
-**Not there yet:** the yes of a real person. So far invented people have said yes to production, and each merge says so with the word "rehearsal".
+**Not there yet:** the yes of a real person to a version. So far invented people have said yes to production, and each merge says so with the word "rehearsal". On 28 December 2026 the owner of this organisation gave the first real yeses here, to changes of our own.
 
 ## The practice apps
 
 `practice-letters` is there to try things out. Whatever we do with it disturbs no team.
 
-The two before it, `practice-app` and `practice-caller`, ended on 25 December 2026. Nothing runs behind their files.
+The two before it, `practice-app` and `practice-caller`, ended on 25 December 2026. Their files went three days later.
 
 ## Where the rest is written
 

@@ -22,7 +22,7 @@
 - [ ] 2.4 A change that is not Pave's, together with task 7.2 of `platform-clusters`. In the test an owner switches the rule off and changes a file, and Security knows it within a minute, also while Pave is off
   - Open: not tried here yet.
 - [ ] 2.5 A pull request that takes a file out. The test tries it with and without `pave app retire`, and sees that only the first is merged
-  - Open: a request that takes files out without `pave app retire` waits for a yes, as it should. Nobody has retired an app with the command here yet.
+  - Seen on 28 December: request 36 took files out without `pave app retire`. It waited for the yes of a real person, and was merged after it. Open: nobody has retired an app with the command here yet.
 - [x] 2.6 Draw the way of a change, and show it at the top of the README. The check of `platform-workflows` compares it with the files under `apps/`. Seen on 26 December, by hand: it found nothing wrong, and with a file for a fourth environment it named that one.
 
 ## 3. The request
