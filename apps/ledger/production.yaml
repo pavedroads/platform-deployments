@@ -2,16 +2,16 @@ apiVersion: pavedroads.dev/v1
 kind: Cell
 app: ledger
 environment: production
-version: v1.0.0
-image: sha256:2f9c0d8171e53e85dde293ca2cab2850227a94882855ff8823c514d293a43e83
-record: R-1068
+version: v1.0.1
+image: sha256:fb213f0d3e5eca84ab68c241cbf9ef221e1ac7fafa3b571dbab7086aa52ea930
+record: R-1359
 owner: settlement
 tier: critical
 data: confidential
 components:
   api:
     type: api 3.1.0
-    openTo: {payments: [write], refunds: [write], payouts: [read, write]}
+    openTo: {payments: [write], refunds: [write], payouts: [read, write, bank]}
     uses: [db]
     objectives: {availability: 99.9%, within: 250 ms}
     copies: 2
