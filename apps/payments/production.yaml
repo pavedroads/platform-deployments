@@ -2,9 +2,9 @@ apiVersion: pavedroads.dev/v1
 kind: Cell
 app: payments
 environment: production
-version: v1.1.0
-image: sha256:529eed7da3c84e80426223d76d4d3ebaa0cdee86882210f849a97c57663ad300
-record: R-1385
+version: v1.0.1
+image: sha256:35c0572b0211f04bb4f6def4ae4bab6baa722a1551747a266867290639868b1d
+record: R-1358
 owner: checkout
 tier: critical
 data: confidential
